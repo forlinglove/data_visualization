@@ -1,0 +1,16 @@
+{
+  "name": "basic-data-visualization",
+  "version": "1.0.0",
+  "description": "Basic data visualization examples using pandas.js and chart.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 3000"
+  },
+  "dependencies": {
+    "pandas-js": "^0.2.4",
+    "chart.js": "^3.9.1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
