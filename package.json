@@ -1,16 +1,19 @@
 {
-  "name": "basic-data-visualization",
+  "name": "js-data-visualization",
   "version": "1.0.0",
-  "description": "Basic data visualization examples using pandas.js and chart.js",
-  "main": "index.html",
+  "description": "Basic data visualization examples using JavaScript",
+  "type": "module",
   "scripts": {
-    "start": "http-server -p 3000"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "dependencies": {
+    "express": "^4.18.2",
     "pandas-js": "^0.2.4",
-    "chart.js": "^3.9.1"
+    "chart.js": "^4.4.0",
+    "csv-parser": "^3.0.0"
   },
   "devDependencies": {
-    "http-server": "^14.1.1"
+    "nodemon": "^3.0.1"
   }
 }
